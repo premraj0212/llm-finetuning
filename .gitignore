@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# made by the scripts
+data/
+qwen*/
+adapters*/
+*.safetensors
+results/
